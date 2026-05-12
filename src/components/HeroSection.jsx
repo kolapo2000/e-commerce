@@ -3,7 +3,10 @@ import { FaArrowLeft } from "react-icons/fa";
 import { FaArrowRight } from "react-icons/fa";
 import { ExploreProduct } from "./ExploreProduct";
 import { ProductPage } from "./ProductPage";
-
+<meta
+  http-equiv="Content-Security-Policy"
+  content="font-src 'self' *.vercel.com *.gstatic.com vercel.live *.vercel-storage.com;"
+></meta>;
 export function HeroSection() {
   const ExploreData = [
     {
